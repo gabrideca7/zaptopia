@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<circle cx="84" cy="62" r="24" fill="#ff5f7e" opacity="0.9" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="172" cy="62" r="24" fill="#ff5f7e" opacity="0.9" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 228 Q50 160 84 128 L172 128 Q206 160 192 228Z" fill="#ff5f7e" opacity="0.9" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="128" cy="104" r="56" fill="#ff5f7e" opacity="0.9" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 64 Q186 92 180 128 Q170 150 150 156 Q186 110 160 64Z" fill="#e0405a" opacity="0.7" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="96" cy="178" rx="20" ry="26" fill="#ff8fa3" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="160" cy="178" rx="20" ry="26" fill="#ff8fa3" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="128" cy="124" rx="26" ry="18" fill="#ffb3c0" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="108" cy="98" rx="5.6000000000000005" ry="7" fill="#22150f" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="106.5" cy="96" r="2.1" fill="#fff" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="148" cy="98" rx="5.6000000000000005" ry="7" fill="#22150f" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="146.5" cy="96" r="2.1" fill="#fff" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="128" cy="116" rx="8" ry="6" fill="#22150f" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M118 132 Q128 140 138 132" fill="none" stroke="#22150f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="98" cy="76" rx="16" ry="7" fill="#fff" opacity="0.6" transform="rotate(-20 98 76)" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="80" cy="170" rx="8" ry="14" fill="#fff" opacity="0.4" transform="rotate(10 80 170)" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

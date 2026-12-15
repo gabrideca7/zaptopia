@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect x="92" y="196" width="28" height="40" rx="6" fill="#9aa4b0" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><rect x="136" y="196" width="28" height="40" rx="6" fill="#9aa4b0" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 200 L74 124 Q74 104 98 102 L158 102 Q182 104 182 124 L180 200Z" fill="#b8c2cc" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 104 Q180 108 180 128 L178 198 L156 198Z" fill="#8a94a0" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128 108 L128 196" fill="none" stroke="#22150f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 30 Q128 14 166 30 L170 96 Q128 110 86 96Z" fill="#c8d2dc" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 26 Q166 30 168 50 L170 94 L150 98Z" fill="#9aa4b0" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M98 58 L158 58 L158 70 L98 70Z" fill="#1a141e" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="114" cy="64" r="4" fill="#ff5f4f" stroke="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="142" cy="64" r="4" fill="#ff5f4f" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128 14 Q140 -4 156 10 Q142 12 134 24Z" fill="#e0405a" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 210 L222 60" fill="none" stroke-width="12" stroke="#22150f" stroke-linejoin="round" stroke-linecap="round"/><path d="M190 210 L222 60" fill="none" stroke="#dfe6ee" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="176" y="150" width="34" height="10" rx="3" fill="#7a4a26" transform="rotate(-12 193 155)" stroke="#22150f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="104" cy="40" rx="14" ry="6" fill="#fff" opacity="0.6" transform="rotate(-20 104 40)" stroke="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
