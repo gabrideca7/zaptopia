@@ -28,17 +28,17 @@
   },
   "messages": [
     {
-      "id": "benvenuto-lancio-2026-11",
-      "date": "2026-11-15",
-      "until": "2027-01-31",
+      "id": "pass-negozio-2026-12",
+      "date": "2026-12-21",
+      "until": "2027-02-15",
       "icon": "🎉",
       "title": {
-        "it": "Benvenuto in Zaptopia!",
-        "en": "Welcome to Zaptopia!"
+        "it": "Arriva il Pass di Zaptopia!",
+        "en": "The Zaptopia Pass is here!"
       },
       "text": {
-        "it": "Zaptopia ora è su App Store e Google Play. Arriva fin dove riesci, sconfiggi i boss di ogni mondo e raccontaci com'è andata con il tasto «Scrivici un parere» nelle Impostazioni.",
-        "en": "Zaptopia is now out on the App Store and Google Play. Get as far as you can, beat the boss of every world and tell us how it went with the \"Send us feedback\" button in Settings."
+        "it": "Con l'aggiornamento di questi giorni: Negozio tutto nuovo, il Pass di Zaptopia con 30 livelli di premi che sali giocando, un'offerta speciale ogni giorno e i dorsi Deluxe che ora si vincono salendo di livello. Appena lo vedi nello store, aggiorna! E scrivici cosa ne pensi con «Scrivici un parere» nelle Impostazioni.",
+        "en": "Coming with this week's update: a brand-new Shop, the Zaptopia Pass with 30 tiers of rewards you climb just by playing, a special offer every day, and Deluxe card backs you now win by leveling up. Update as soon as you see it in the store! And tell us what you think with \"Send us feedback\" in Settings."
       }
     }
   ],
