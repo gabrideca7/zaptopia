@@ -6,7 +6,7 @@
   },
   "latest": {
     "ios": "1.44",
-    "android": "1.44"
+    "android": "1.51"
   },
   "min": {
     "ios": "1.0",
@@ -27,6 +27,20 @@
     }
   },
   "messages": [
+    {
+      "id": "uscita-1-51",
+      "date": "2026-12-27",
+      "until": "2027-01-31",
+      "icon": "⚔️",
+      "title": {
+        "it": "È arrivata la 1.51!",
+        "en": "Version 1.51 is here!"
+      },
+      "text": {
+        "it": "Occhio alla Nemesi: il boss che ti batte ti ruba una carta. E dal 1° gennaio arrivano 4 carte nuove, la Befana a Razzo e il Pass di gennaio con il dorso Aurora.",
+        "en": "Watch out for your Nemesis: the boss that beats you steals one of your cards. And from January 1st: 4 new cards, the Rocket Granny and the January Pass with the Aurora card back."
+      }
+    },
     {
       "id": "pass-negozio-2026-12",
       "date": "2026-12-21",
