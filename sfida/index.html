@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sfida su Zaptopia</title>
+<meta name="description" content="Stesse carte, stesso turno, un attacco solo. Riesci a colpire più forte?">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Riesci a battermi? · Zaptopia">
+<meta property="og:description" content="Stesse carte, stesso turno, un attacco solo.">
+<meta property="og:image" content="https://gabrideca7.github.io/zaptopia/sfida/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1533">
+<link rel="icon" href="../game/icon-512.png">
+<style>
+@font-face { font-family: Lilita; src: url(lilita.woff2) format('woff2'); font-display: swap }
+@font-face { font-family: Montserrat; font-weight: 700; src: url(montserrat.woff2) format('woff2'); font-display: swap }
+* { box-sizing: border-box; margin: 0 }
+body {
+  min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 24px;
+  padding: max(24px, env(safe-area-inset-top)) 22px max(28px, env(safe-area-inset-bottom));
+  color: #fff; text-align: center; font: 700 18px/1.45 Montserrat, system-ui, sans-serif;
+  background-color: #0a1533; background-image: linear-gradient(rgba(10, 21, 51, .82), rgba(10, 21, 51, .3) 45%, rgba(10, 21, 51, .92)), url(bg.webp); background-size: cover; background-position: center bottom;
+}
+main { width: 100%; max-width: 480px }
+.logo { width: min(210px, 50vw); height: auto }
+h1, p { text-wrap: balance }
+h1 { font: 400 clamp(32px, 9vw, 46px)/1.08 Lilita, sans-serif; overflow-wrap: anywhere; margin-bottom: 10px; text-shadow: 4px 0px 0 #0a1533, 3.7px 1.5px 0 #0a1533, 2.8px 2.8px 0 #0a1533, 1.5px 3.7px 0 #0a1533, 0px 4px 0 #0a1533, -1.5px 3.7px 0 #0a1533, -2.8px 2.8px 0 #0a1533, -3.7px 1.5px 0 #0a1533, -4px 0px 0 #0a1533, -3.7px -1.5px 0 #0a1533, -2.8px -2.8px 0 #0a1533, -1.5px -3.7px 0 #0a1533, -0px -4px 0 #0a1533, 1.5px -3.7px 0 #0a1533, 2.8px -2.8px 0 #0a1533, 3.7px -1.5px 0 #0a1533 }
+.hit { font: 400 clamp(110px, 38vw, 190px)/1 Lilita, sans-serif; color: #ffd23f; text-shadow: 7px 0px 0 #0a1533, 6.8px 1.8px 0 #0a1533, 6.1px 3.5px 0 #0a1533, 4.9px 4.9px 0 #0a1533, 3.5px 6.1px 0 #0a1533, 1.8px 6.8px 0 #0a1533, 0px 7px 0 #0a1533, -1.8px 6.8px 0 #0a1533, -3.5px 6.1px 0 #0a1533, -4.9px 4.9px 0 #0a1533, -6.1px 3.5px 0 #0a1533, -6.8px 1.8px 0 #0a1533, -7px 0px 0 #0a1533, -6.8px -1.8px 0 #0a1533, -6.1px -3.5px 0 #0a1533, -4.9px -4.9px 0 #0a1533, -3.5px -6.1px 0 #0a1533, -1.8px -6.8px 0 #0a1533, -0px -7px 0 #0a1533, 1.8px -6.8px 0 #0a1533, 3.5px -6.1px 0 #0a1533, 4.9px -4.9px 0 #0a1533, 6.1px -3.5px 0 #0a1533, 6.8px -1.8px 0 #0a1533; margin: 6px 0 }
+main p { text-shadow: 0 2px 8px #0a1533, 0 0 2px #0a1533 }
+footer { width: 100%; max-width: 420px }
+.go { display: block; padding: 20px 16px; border-radius: 20px; background: #2f9a45; border: 4px solid #0a1533; color: #fff; font: 400 32px/1 Lilita, sans-serif; text-decoration: none }
+.go:hover { background: #38ab50 } .go:active { transform: translateY(2px) }
+a:focus-visible { outline: 4px solid #ffd23f; outline-offset: 3px }
+footer p { margin-top: 18px; font-size: 16px }
+footer p a { color: #ffd23f; text-underline-offset: 3px; display: inline-block; padding: 6px 2px }
+[hidden] { display: none !important }
+</style>
+</head>
+<body>
+<img class="logo" src="logo.webp" alt="Zaptopia" width="560" height="399">
+<main>
+  <h1 id="who">Un amico ti sfida</h1>
+  <div class="hit" id="hit" hidden></div>
+  <p id="what">Stesse carte, stesso turno, un attacco solo. Riesci a colpire più forte?</p>
+</main>
+<footer>
+  <a class="go" id="go" href="https://play.google.com/store/apps/details?id=com.zaptopia.game">Accetta la sfida</a>
+  <p id="help"></p>
+</footer>
+<script>
+(function () {
+  var it = /^it/i.test(navigator.language || 'it');
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.zaptopia.game', APPLE = 'https://apps.apple.com/app/id6819222989';
+  var ua = navigator.userAgent, android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var $ = function (id) { return document.getElementById(id); };
+  // il link: ...#1.<colpo>.<nome>.<turno>. Nome e colpo si leggono da qui, senza server; il resto lo legge il gioco.
+  var code = location.hash.slice(1); try { code = decodeURIComponent(code); } catch (e) { /* resta com'è */ }
+  if (!/^1\.[\w.~-]+$/.test(code)) code = '';
+  var part = code.split('.'), hit = parseInt(part[1], 36), name = '';
+  try { name = new TextDecoder().decode(Uint8Array.from(atob((part[2] || '').replace(/-/g, '+').replace(/_/g, '/')), function (c) { return c.charCodeAt(0); })); } catch (e) { /* senza nome */ }
+  if (!/^[\p{L}\p{N} _.-]{3,14}$/u.test(name)) name = '';
+  var store = '<a href="' + (ios ? APPLE : PLAY) + '">' + (it ? 'Scaricalo gratis' : 'Get it free') + '</a>';
+  // ?i=ABC234: il codice d'invito di chi ha mandato il link (vale per chi comincia adesso)
+  var inv = (/[?&]i=([A-HJ-NP-Z2-9]{6})\b/i.exec(location.search) || [])[1] || ''; inv = inv.toUpperCase();
+  if (!it) { document.documentElement.lang = 'en'; document.title = 'Zaptopia challenge'; }
+  var open = function (q) { return android ? 'intent://sfida?' + q + '#Intent;scheme=zaptopia;package=com.zaptopia.game;S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end' : 'zaptopia://sfida?' + q; };
+  if (!code && inv) {
+    // solo invito: il codice in grande, poi il gioco
+    document.title = it ? 'Vieni a giocare a Zaptopia' : 'Come play Zaptopia';
+    $('who').textContent = it ? 'Il tuo codice amico' : 'Your friend code';
+    $('hit').textContent = inv; $('hit').hidden = false; $('hit').style.fontSize = 'min(19vw, 104px)';
+    $('what').textContent = it ? "Batti il primo boss e vincete una Busta d'Oro a testa." : 'Beat the first boss and you both win a Gold Pack.';
+    $('go').textContent = it ? 'Scarica Zaptopia' : 'Get Zaptopia';
+    $('go').href = ios ? APPLE : PLAY;
+    if (android || ios) $('help').innerHTML = (it ? "Dopo averlo installato torna qui e " : 'Once installed, come back here and ') + '<a href="' + open('i=' + inv) + '">' + (it ? 'attiva il codice' : 'activate the code') + '</a>.';
+    else $('help').textContent = it ? 'Apri questo link sul telefono, oppure scrivi il codice nel gioco: Sfide, Invita un amico.' : 'Open this link on your phone, or type the code in the game: Challenges, Invite a friend.';
+    return;
+  }
+  if (!code) {
+    $('who').textContent = it ? 'Questo link non è completo' : 'This link is incomplete';
+    $('what').textContent = it ? 'Chiedi al tuo amico di mandartelo di nuovo, oppure prova Zaptopia.' : 'Ask your friend to send it again, or try Zaptopia.';
+    $('go').textContent = it ? 'Scarica Zaptopia' : 'Get Zaptopia';
+    $('go').href = ios ? APPLE : PLAY;
+    return;
+  }
+  $('who').textContent = name ? (it ? name + ' ti sfida' : name + ' challenges you') : (it ? 'Un amico ti sfida' : 'A friend challenges you');
+  $('what').textContent = it ? 'Stesse carte, stesso turno, un attacco solo. Riesci a colpire più forte?' : 'Same cards, same turn, one attack. Can you hit harder?';
+  if (hit > 0 && hit < 1e9) { var n = hit > 9999 ? hit.toLocaleString(it ? 'it-IT' : 'en-US') : String(hit); $('hit').textContent = n; $('hit').hidden = false; if (n.length > 4) $('hit').style.fontSize = 'min(' + Math.floor(130 / n.length) + 'vw, ' + Math.floor(800 / n.length) + 'px)'; }
+  if (android || ios) $('go').href = open('c=' + code + (inv ? '&i=' + inv : ''));
+  if (android || ios) {
+    $('go').textContent = it ? 'Accetta la sfida' : 'Accept the challenge';
+    $('help').innerHTML = (it ? 'Non hai Zaptopia? ' : "Don't have Zaptopia? ") + store + (it ? ', poi torna qui e tocca di nuovo il pulsante.' : ', then come back here and tap the button again.');
+  } else {
+    // dal computer il gioco non c'è: si apre dal telefono, oppure si prova la demo
+    $('go').textContent = it ? 'Prova la demo' : 'Try the demo';
+    $('go').href = it ? '../' : '../en/';
+    $('help').textContent = it ? 'La sfida si gioca sul telefono: apri lì questo stesso link.' : 'The challenge is played on your phone: open this same link there.';
+  }
+})();
+</script>
+</body>
+</html>
