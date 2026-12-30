@@ -5,8 +5,8 @@
     "android": false
   },
   "latest": {
-    "ios": "1.44",
-    "android": "1.51"
+    "ios": "1.52",
+    "android": "1.53"
   },
   "min": {
     "ios": "1.0",
