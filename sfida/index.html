@@ -57,10 +57,11 @@ footer p a { color: #ffd23f; text-underline-offset: 3px; display: inline-block; 
   var ua = navigator.userAgent, android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var $ = function (id) { return document.getElementById(id); };
   // il link: ...#1.<colpo>.<nome>.<turno>. Nome e colpo si leggono da qui, senza server; il resto lo legge il gioco.
+  // Dalla 1.53 anche ...#A1.<nome>.<mazzo>: il mazzo di un amico da battere nell'Arena.
   var code = location.hash.slice(1); try { code = decodeURIComponent(code); } catch (e) { /* resta com'è */ }
-  if (!/^1\.[\w.~-]+$/.test(code)) code = '';
-  var part = code.split('.'), hit = parseInt(part[1], 36), name = '';
-  try { name = new TextDecoder().decode(Uint8Array.from(atob((part[2] || '').replace(/-/g, '+').replace(/_/g, '/')), function (c) { return c.charCodeAt(0); })); } catch (e) { /* senza nome */ }
+  if (!/^A?1\.[\w.~-]+$/.test(code)) code = '';
+  var part = code.split('.'), deck = part[0] === 'A1', hit = deck ? 0 : parseInt(part[1], 36), name = '';
+  try { name = new TextDecoder().decode(Uint8Array.from(atob((part[deck ? 1 : 2] || '').replace(/-/g, '+').replace(/_/g, '/')), function (c) { return c.charCodeAt(0); })); } catch (e) { /* senza nome */ }
   if (!/^[\p{L}\p{N} _.-]{3,14}$/u.test(name)) name = '';
   var store = '<a href="' + (ios ? APPLE : PLAY) + '">' + (it ? 'Scaricalo gratis' : 'Get it free') + '</a>';
   // ?i=ABC234: il codice d'invito di chi ha mandato il link (vale per chi comincia adesso)
@@ -87,7 +88,8 @@ footer p a { color: #ffd23f; text-underline-offset: 3px; display: inline-block; 
     return;
   }
   $('who').textContent = name ? (it ? name + ' ti sfida' : name + ' challenges you') : (it ? 'Un amico ti sfida' : 'A friend challenges you');
-  $('what').textContent = it ? 'Stesse carte, stesso turno, un attacco solo. Riesci a colpire più forte?' : 'Same cards, same turn, one attack. Can you hit harder?';
+  if (deck) $('what').textContent = it ? 'Ti ha mandato il suo mazzo. Prepara il tuo e battilo nell\'Arena.' : 'They sent you their deck. Build yours and beat it in the Arena.';
+  else $('what').textContent = it ? 'Stesse carte, stesso turno, un attacco solo. Riesci a colpire più forte?' : 'Same cards, same turn, one attack. Can you hit harder?';
   if (hit > 0 && hit < 1e9) { var n = hit > 9999 ? hit.toLocaleString(it ? 'it-IT' : 'en-US') : String(hit); $('hit').textContent = n; $('hit').hidden = false; if (n.length > 4) $('hit').style.fontSize = 'min(' + Math.floor(130 / n.length) + 'vw, ' + Math.floor(800 / n.length) + 'px)'; }
   if (android || ios) $('go').href = open('c=' + code + (inv ? '&i=' + inv : ''));
   if (android || ios) {
