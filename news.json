@@ -5,7 +5,7 @@
     "android": false
   },
   "latest": {
-    "ios": "1.52",
+    "ios": "1.53",
     "android": "1.53"
   },
   "min": {
@@ -28,9 +28,23 @@
   },
   "messages": [
     {
+      "id": "gennaio-2027",
+      "date": "2027-01-01",
+      "until": "2027-01-31",
+      "icon": "🎁",
+      "title": {
+        "it": "Buon anno da Zaptopia!",
+        "en": "Happy New Year!"
+      },
+      "text": {
+        "it": "Da oggi trovi 4 carte nuove, la Befana a Razzo tra i boss e il Pass di gennaio con il dorso Aurora. E nell'Arena costruisci il tuo mazzo e lo metti contro quelli dei rivali. Ti manca qualcosa? Aggiorna Zaptopia dallo store.",
+        "en": "From today: 4 new cards, the Rocket Granny among the bosses and the January Pass with the Aurora card back. And in the Arena you build your own deck and pit it against your rivals' decks. Missing something? Update Zaptopia from the store."
+      }
+    },
+    {
       "id": "uscita-1-51",
       "date": "2026-12-27",
-      "until": "2027-01-31",
+      "until": "2026-12-31",
       "icon": "⚔️",
       "title": {
         "it": "È arrivata la 1.51!",
