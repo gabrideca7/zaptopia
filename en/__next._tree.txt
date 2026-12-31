@@ -1,7 +1,7 @@
-:HL["/zaptopia/_next/static/chunks/1g1zv_-jyta71.css","style"]
+:HL["/zaptopia/_next/static/chunks/081au4lj2gkuf.css","style"]
 :HC["/",""]
 :HL["/zaptopia/game/logo.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"en","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"-SyQruovvmU9i3pJwZpue","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"T8FiTqR7tLiBUDI2l6g6w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
